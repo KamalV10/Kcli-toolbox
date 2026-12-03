@@ -3,17 +3,19 @@ name = "kcli-toolbox"
 version = "0.0.1"
 description = "Soon..."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
+
 authors = [
-    { name = "KamalV10", email = "242195731+KamalV10@users.noreply.github.com" }
+  { name = "KamalV10", email = "242195731+KamalV10@users.noreply.github.com" }
 ]
+
 dependencies = [
-    "rich>=15.0.0",
-    "typer>=0.27.3",
+  "rich>=15.0.0",
+  "typer>=0.27.3",
 ]
 
 [project.scripts]
-kct = "kcli_toolbox.__main__:app"
+kct = "kcli_toolbox.main:app"
 
 [build-system]
 requires = ["uv_build>=0.12.22,<0.13.0"]
@@ -21,3 +23,4 @@ build-backend = "uv_build"
 
 [tool.uv.build-backend]
 module-root = "src"
+module-name = "kcli_toolbox"
